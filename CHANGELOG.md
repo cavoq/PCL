@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+- Build with Go 1.26.12 and `golang.org/x/net` v0.64.0 to incorporate the
+  fixes for GO-2026-7049 and GO-2026-7051 in `net/http`, and GO-2026-7052 in
+  `net/http` and `golang.org/x/net`.
+
 ## [7.0.1] - 2026-11-17
 
 ### Security
