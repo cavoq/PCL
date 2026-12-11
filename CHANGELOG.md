@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [7.0.2] - 2026-12-11
+
 ### Security
 - Build with Go 1.26.12 and `golang.org/x/net` v0.64.0 to incorporate the
   fixes for GO-2026-7049 and GO-2026-7051 in `net/http`, and GO-2026-7052 in
@@ -699,7 +701,9 @@ Review any policies using `isNull` or absent-field checks against the updated no
 
 - See git history for earlier changes
 
-[Unreleased]: https://github.com/cavoq/PCL/compare/v7.0.0...HEAD
+[Unreleased]: https://github.com/cavoq/PCL/compare/v7.0.2...HEAD
+[7.0.2]: https://github.com/cavoq/PCL/compare/v7.0.1...v7.0.2
+[7.0.1]: https://github.com/cavoq/PCL/compare/v7.0.0...v7.0.1
 [7.0.0]: https://github.com/cavoq/PCL/compare/v6.0.0...v7.0.0
 [6.0.0]: https://github.com/cavoq/PCL/compare/v5.2.0...v6.0.0
 [5.2.0]: https://github.com/cavoq/PCL/compare/v5.1.0...v5.2.0
